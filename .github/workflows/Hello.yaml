@@ -1,32 +1,18 @@
-name: Basic CI Pipeline
 
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
+name: Hello World Workflow
+
+on: push
 
 jobs:
-  build:
+  hello-world:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout code
-
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Show files
-        run: ls -la
+      - name: Print Hello World
+        run: echo "Hello World!! My first GitHub Actions workflow."
 
-      - name: Run basic test
-        run: |
-          echo "Running basic test..."
-          test -f services.txt
-
-
-      - name: Build step
-        run: |
-          echo "Build completed successfully!"
-
+      - name: Print Current Date
+        run: date
