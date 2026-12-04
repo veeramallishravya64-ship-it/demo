@@ -12,7 +12,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Print Hello World
-        run: echo "Hello World! My first GitHub Actions workflow."
+        run: echo "Hello World!! My first GitHub Actions workflow."
 
       - name: Print Current Date
         run: date
