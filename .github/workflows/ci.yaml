@@ -1,0 +1,22 @@
+
+name: My First CI Pipeline
+
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Print Welcome Message
+        run: echo "Welcome to GitHub Actions!"
+
+      - name: Display Current Date
+        run: date
+
+      - name: Pipeline Success
+        run: echo "CI Pipeline Executed Successfully!"

@@ -14,3 +14,7 @@ output "vm_machine_type" {
 output "vm_external_ip" {
   value = module.compute_instance.vm_external_ip
 }
+output "environment" {
+  description = "Current Terraform workspace"
+  value       = local.environment
+}
